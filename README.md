@@ -1,0 +1,2 @@
+# Hanafuda_Redirect
+リダイレクト
